@@ -1,0 +1,538 @@
+[
+  {
+    "experiment":"word_unigram + Naive Bayes",
+    "representation":"word_unigram",
+    "classifier":"Naive Bayes",
+    "tfidf":{
+      "analyzer":"word",
+      "min_df":1,
+      "max_df":1.0,
+      "sublinear_tf":true,
+      "ngram_range":[
+        1,
+        1
+      ]
+    },
+    "configuration":"alpha=1.0, fit_prior=True",
+    "accuracy":0.9190751445,
+    "precision_phishing":0.9512195122,
+    "recall_phishing":0.7647058824,
+    "f1_phishing":0.847826087,
+    "confusion_matrix":[
+      [
+        120,
+        2
+      ],
+      [
+        12,
+        39
+      ]
+    ],
+    "true_negative":120,
+    "false_positive":2,
+    "false_negative":12,
+    "true_positive":39,
+    "classification_report":{
+      "Hợp lệ":{
+        "precision":0.9090909091,
+        "recall":0.9836065574,
+        "f1-score":0.9448818898,
+        "support":122.0
+      },
+      "Lừa đảo qua SMS":{
+        "precision":0.9512195122,
+        "recall":0.7647058824,
+        "f1-score":0.847826087,
+        "support":51.0
+      },
+      "accuracy":0.9190751445,
+      "macro avg":{
+        "precision":0.9301552106,
+        "recall":0.8741562199,
+        "f1-score":0.8963539884,
+        "support":173.0
+      },
+      "weighted avg":{
+        "precision":0.9215103239,
+        "recall":0.9190751445,
+        "f1-score":0.9162700635,
+        "support":173.0
+      }
+    },
+    "cv_mean_accuracy":0.9202898551,
+    "cv_mean_precision_phishing":0.9939393939,
+    "cv_mean_recall_phishing":0.7325609756,
+    "cv_mean_f1_phishing":0.8417397617,
+    "cv_std_f1_phishing":0.0458966909,
+    "convergence_warnings":0
+  },
+  {
+    "experiment":"word_unigram + LinearSVC",
+    "representation":"word_unigram",
+    "classifier":"LinearSVC",
+    "tfidf":{
+      "analyzer":"word",
+      "min_df":1,
+      "max_df":1.0,
+      "sublinear_tf":true,
+      "ngram_range":[
+        1,
+        1
+      ]
+    },
+    "configuration":"C=1.0, class_weight=None, max_iter=10000, random_state=42",
+    "accuracy":0.9710982659,
+    "precision_phishing":0.9423076923,
+    "recall_phishing":0.9607843137,
+    "f1_phishing":0.9514563107,
+    "confusion_matrix":[
+      [
+        119,
+        3
+      ],
+      [
+        2,
+        49
+      ]
+    ],
+    "true_negative":119,
+    "false_positive":3,
+    "false_negative":2,
+    "true_positive":49,
+    "classification_report":{
+      "Hợp lệ":{
+        "precision":0.9834710744,
+        "recall":0.9754098361,
+        "f1-score":0.9794238683,
+        "support":122.0
+      },
+      "Lừa đảo qua SMS":{
+        "precision":0.9423076923,
+        "recall":0.9607843137,
+        "f1-score":0.9514563107,
+        "support":51.0
+      },
+      "accuracy":0.9710982659,
+      "macro avg":{
+        "precision":0.9628893833,
+        "recall":0.9680970749,
+        "f1-score":0.9654400895,
+        "support":173.0
+      },
+      "weighted avg":{
+        "precision":0.9713362045,
+        "recall":0.9710982659,
+        "f1-score":0.971179097,
+        "support":173.0
+      }
+    },
+    "cv_mean_accuracy":0.9652173913,
+    "cv_mean_precision_phishing":0.9703658537,
+    "cv_mean_recall_phishing":0.911097561,
+    "cv_mean_f1_phishing":0.9383029521,
+    "cv_std_f1_phishing":0.0224721472,
+    "convergence_warnings":0
+  },
+  {
+    "experiment":"word_unigram_bigram + Naive Bayes",
+    "representation":"word_unigram_bigram",
+    "classifier":"Naive Bayes",
+    "tfidf":{
+      "analyzer":"word",
+      "min_df":1,
+      "max_df":1.0,
+      "sublinear_tf":true,
+      "ngram_range":[
+        1,
+        2
+      ]
+    },
+    "configuration":"alpha=1.0, fit_prior=True",
+    "accuracy":0.9132947977,
+    "precision_phishing":0.95,
+    "recall_phishing":0.7450980392,
+    "f1_phishing":0.8351648352,
+    "confusion_matrix":[
+      [
+        120,
+        2
+      ],
+      [
+        13,
+        38
+      ]
+    ],
+    "true_negative":120,
+    "false_positive":2,
+    "false_negative":13,
+    "true_positive":38,
+    "classification_report":{
+      "Hợp lệ":{
+        "precision":0.9022556391,
+        "recall":0.9836065574,
+        "f1-score":0.9411764706,
+        "support":122.0
+      },
+      "Lừa đảo qua SMS":{
+        "precision":0.95,
+        "recall":0.7450980392,
+        "f1-score":0.8351648352,
+        "support":51.0
+      },
+      "accuracy":0.9132947977,
+      "macro avg":{
+        "precision":0.9261278195,
+        "recall":0.8643522983,
+        "f1-score":0.8881706529,
+        "support":173.0
+      },
+      "weighted avg":{
+        "precision":0.9163305663,
+        "recall":0.9132947977,
+        "f1-score":0.9099244856,
+        "support":173.0
+      }
+    },
+    "cv_mean_accuracy":0.9202898551,
+    "cv_mean_precision_phishing":1.0,
+    "cv_mean_recall_phishing":0.7276829268,
+    "cv_mean_f1_phishing":0.8399117956,
+    "cv_std_f1_phishing":0.0605362752,
+    "convergence_warnings":0
+  },
+  {
+    "experiment":"word_unigram_bigram + LinearSVC",
+    "representation":"word_unigram_bigram",
+    "classifier":"LinearSVC",
+    "tfidf":{
+      "analyzer":"word",
+      "min_df":1,
+      "max_df":1.0,
+      "sublinear_tf":true,
+      "ngram_range":[
+        1,
+        2
+      ]
+    },
+    "configuration":"C=1.0, class_weight=None, max_iter=10000, random_state=42",
+    "accuracy":0.9710982659,
+    "precision_phishing":0.9423076923,
+    "recall_phishing":0.9607843137,
+    "f1_phishing":0.9514563107,
+    "confusion_matrix":[
+      [
+        119,
+        3
+      ],
+      [
+        2,
+        49
+      ]
+    ],
+    "true_negative":119,
+    "false_positive":3,
+    "false_negative":2,
+    "true_positive":49,
+    "classification_report":{
+      "Hợp lệ":{
+        "precision":0.9834710744,
+        "recall":0.9754098361,
+        "f1-score":0.9794238683,
+        "support":122.0
+      },
+      "Lừa đảo qua SMS":{
+        "precision":0.9423076923,
+        "recall":0.9607843137,
+        "f1-score":0.9514563107,
+        "support":51.0
+      },
+      "accuracy":0.9710982659,
+      "macro avg":{
+        "precision":0.9628893833,
+        "recall":0.9680970749,
+        "f1-score":0.9654400895,
+        "support":173.0
+      },
+      "weighted avg":{
+        "precision":0.9713362045,
+        "recall":0.9710982659,
+        "f1-score":0.971179097,
+        "support":173.0
+      }
+    },
+    "cv_mean_accuracy":0.9666666667,
+    "cv_mean_precision_phishing":0.9745233628,
+    "cv_mean_recall_phishing":0.9112195122,
+    "cv_mean_f1_phishing":0.9403209877,
+    "cv_std_f1_phishing":0.0384860183,
+    "convergence_warnings":0
+  },
+  {
+    "experiment":"char_3_5 + Naive Bayes",
+    "representation":"char_3_5",
+    "classifier":"Naive Bayes",
+    "tfidf":{
+      "analyzer":"char",
+      "ngram_range":[
+        3,
+        5
+      ],
+      "min_df":1,
+      "max_df":1.0,
+      "sublinear_tf":true
+    },
+    "configuration":"alpha=1.0, fit_prior=True",
+    "accuracy":0.8901734104,
+    "precision_phishing":0.9444444444,
+    "recall_phishing":0.6666666667,
+    "f1_phishing":0.7816091954,
+    "confusion_matrix":[
+      [
+        120,
+        2
+      ],
+      [
+        17,
+        34
+      ]
+    ],
+    "true_negative":120,
+    "false_positive":2,
+    "false_negative":17,
+    "true_positive":34,
+    "classification_report":{
+      "Hợp lệ":{
+        "precision":0.8759124088,
+        "recall":0.9836065574,
+        "f1-score":0.9266409266,
+        "support":122.0
+      },
+      "Lừa đảo qua SMS":{
+        "precision":0.9444444444,
+        "recall":0.6666666667,
+        "f1-score":0.7816091954,
+        "support":51.0
+      },
+      "accuracy":0.8901734104,
+      "macro avg":{
+        "precision":0.9101784266,
+        "recall":0.825136612,
+        "f1-score":0.854125061,
+        "support":173.0
+      },
+      "weighted avg":{
+        "precision":0.8961154944,
+        "recall":0.8901734104,
+        "f1-score":0.8838859076,
+        "support":173.0
+      }
+    },
+    "cv_mean_accuracy":0.9101449275,
+    "cv_mean_precision_phishing":0.9944444444,
+    "cv_mean_recall_phishing":0.697804878,
+    "cv_mean_f1_phishing":0.8132918663,
+    "cv_std_f1_phishing":0.0946843814,
+    "convergence_warnings":0
+  },
+  {
+    "experiment":"char_3_5 + LinearSVC",
+    "representation":"char_3_5",
+    "classifier":"LinearSVC",
+    "tfidf":{
+      "analyzer":"char",
+      "ngram_range":[
+        3,
+        5
+      ],
+      "min_df":1,
+      "max_df":1.0,
+      "sublinear_tf":true
+    },
+    "configuration":"C=1.0, class_weight=None, max_iter=10000, random_state=42",
+    "accuracy":0.9710982659,
+    "precision_phishing":0.96,
+    "recall_phishing":0.9411764706,
+    "f1_phishing":0.9504950495,
+    "confusion_matrix":[
+      [
+        120,
+        2
+      ],
+      [
+        3,
+        48
+      ]
+    ],
+    "true_negative":120,
+    "false_positive":2,
+    "false_negative":3,
+    "true_positive":48,
+    "classification_report":{
+      "Hợp lệ":{
+        "precision":0.9756097561,
+        "recall":0.9836065574,
+        "f1-score":0.9795918367,
+        "support":122.0
+      },
+      "Lừa đảo qua SMS":{
+        "precision":0.96,
+        "recall":0.9411764706,
+        "f1-score":0.9504950495,
+        "support":51.0
+      },
+      "accuracy":0.9710982659,
+      "macro avg":{
+        "precision":0.967804878,
+        "recall":0.962391514,
+        "f1-score":0.9650434431,
+        "support":173.0
+      },
+      "weighted avg":{
+        "precision":0.9710080361,
+        "recall":0.9710982659,
+        "f1-score":0.9710141711,
+        "support":173.0
+      }
+    },
+    "cv_mean_accuracy":0.9695652174,
+    "cv_mean_precision_phishing":0.9698040442,
+    "cv_mean_recall_phishing":0.9259756098,
+    "cv_mean_f1_phishing":0.9465252945,
+    "cv_std_f1_phishing":0.0278387201,
+    "convergence_warnings":0
+  },
+  {
+    "experiment":"char_wb_3_5 + Naive Bayes",
+    "representation":"char_wb_3_5",
+    "classifier":"Naive Bayes",
+    "tfidf":{
+      "analyzer":"char_wb",
+      "ngram_range":[
+        3,
+        5
+      ],
+      "min_df":1,
+      "max_df":1.0,
+      "sublinear_tf":true
+    },
+    "configuration":"alpha=1.0, fit_prior=True",
+    "accuracy":0.9075144509,
+    "precision_phishing":0.9487179487,
+    "recall_phishing":0.7254901961,
+    "f1_phishing":0.8222222222,
+    "confusion_matrix":[
+      [
+        120,
+        2
+      ],
+      [
+        14,
+        37
+      ]
+    ],
+    "true_negative":120,
+    "false_positive":2,
+    "false_negative":14,
+    "true_positive":37,
+    "classification_report":{
+      "Hợp lệ":{
+        "precision":0.8955223881,
+        "recall":0.9836065574,
+        "f1-score":0.9375,
+        "support":122.0
+      },
+      "Lừa đảo qua SMS":{
+        "precision":0.9487179487,
+        "recall":0.7254901961,
+        "f1-score":0.8222222222,
+        "support":51.0
+      },
+      "accuracy":0.9075144509,
+      "macro avg":{
+        "precision":0.9221201684,
+        "recall":0.8545483767,
+        "f1-score":0.8798611111,
+        "support":173.0
+      },
+      "weighted avg":{
+        "precision":0.9112043163,
+        "recall":0.9075144509,
+        "f1-score":0.9035163776,
+        "support":173.0
+      }
+    },
+    "cv_mean_accuracy":0.9115942029,
+    "cv_mean_precision_phishing":0.9942857143,
+    "cv_mean_recall_phishing":0.7029268293,
+    "cv_mean_f1_phishing":0.8178709346,
+    "cv_std_f1_phishing":0.0866766963,
+    "convergence_warnings":0
+  },
+  {
+    "experiment":"char_wb_3_5 + LinearSVC",
+    "representation":"char_wb_3_5",
+    "classifier":"LinearSVC",
+    "tfidf":{
+      "analyzer":"char_wb",
+      "ngram_range":[
+        3,
+        5
+      ],
+      "min_df":1,
+      "max_df":1.0,
+      "sublinear_tf":true
+    },
+    "configuration":"C=1.0, class_weight=None, max_iter=10000, random_state=42",
+    "accuracy":0.9710982659,
+    "precision_phishing":0.9423076923,
+    "recall_phishing":0.9607843137,
+    "f1_phishing":0.9514563107,
+    "confusion_matrix":[
+      [
+        119,
+        3
+      ],
+      [
+        2,
+        49
+      ]
+    ],
+    "true_negative":119,
+    "false_positive":3,
+    "false_negative":2,
+    "true_positive":49,
+    "classification_report":{
+      "Hợp lệ":{
+        "precision":0.9834710744,
+        "recall":0.9754098361,
+        "f1-score":0.9794238683,
+        "support":122.0
+      },
+      "Lừa đảo qua SMS":{
+        "precision":0.9423076923,
+        "recall":0.9607843137,
+        "f1-score":0.9514563107,
+        "support":51.0
+      },
+      "accuracy":0.9710982659,
+      "macro avg":{
+        "precision":0.9628893833,
+        "recall":0.9680970749,
+        "f1-score":0.9654400895,
+        "support":173.0
+      },
+      "weighted avg":{
+        "precision":0.9713362045,
+        "recall":0.9710982659,
+        "f1-score":0.971179097,
+        "support":173.0
+      }
+    },
+    "cv_mean_accuracy":0.9724637681,
+    "cv_mean_precision_phishing":0.9652806814,
+    "cv_mean_recall_phishing":0.9406097561,
+    "cv_mean_f1_phishing":0.952098261,
+    "cv_std_f1_phishing":0.0249162101,
+    "convergence_warnings":0
+  }
+]

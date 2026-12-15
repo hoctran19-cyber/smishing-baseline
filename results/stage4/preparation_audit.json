@@ -1,0 +1,24 @@
+{
+  "n_test": 173,
+  "n_selected": 20,
+  "selection": "Toàn bộ lỗi LinearSVC ∪ mọi bất đồng NB/SVM; thêm tối đa hai mẫu đúng cho mỗi nhãn với random_state=42; bỏ trùng theo source_record.",
+  "all_svm_errors_included": true,
+  "all_nb_svm_disagreements_included": true,
+  "sample_actual_label_counts": {
+    "Lừa đảo qua SMS": 15,
+    "Hợp lệ": 5
+  },
+  "sample_svm_error_count": 5,
+  "sample_disagreement_count": 12,
+  "model_path": "models/tfidf_svm.pkl",
+  "model_class_order": [
+    0,
+    1
+  ],
+  "coefficient_features": 10863,
+  "max_score_reconstruction_error": 0.0,
+  "prediction_match_stage3": true,
+  "sklearn_version_at_load": "1.9.1",
+  "model_compatibility_warnings": [],
+  "ground_truth_in_prompts": false
+}

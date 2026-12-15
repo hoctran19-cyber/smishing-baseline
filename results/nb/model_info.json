@@ -1,0 +1,10 @@
+{
+  "model_file": "tfidf_naive_bayes.pkl",
+  "pipeline_steps": [
+    "TfidfVectorizer",
+    "MultinomialNB"
+  ],
+  "training_samples": 690,
+  "vocabulary_size": 10863,
+  "note": "TF-IDF chỉ được fit trên tập train thông qua Pipeline.fit(X_train, y_train)."
+}

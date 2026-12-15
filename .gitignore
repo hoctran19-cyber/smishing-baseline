@@ -1,0 +1,20 @@
+# Local credentials and Python environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# OS and editor files
+.DS_Store
+~$*.docx
+
+# Local tool package, not part of the project
+viet-natural-writing.skill
+
+# Private Stage 4 evaluation artifacts
+results/stage4/official_blind_key_private.csv
+results/stage4/selected_sample_internal.csv
+results/stage4/model_evidence_internal.json

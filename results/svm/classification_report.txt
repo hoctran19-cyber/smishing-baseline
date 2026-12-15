@@ -1,0 +1,8 @@
+                 precision    recall  f1-score   support
+
+         Hợp lệ       0.98      0.98      0.98       122
+Lừa đảo qua SMS       0.94      0.96      0.95        51
+
+       accuracy                           0.97       173
+      macro avg       0.96      0.97      0.97       173
+   weighted avg       0.97      0.97      0.97       173

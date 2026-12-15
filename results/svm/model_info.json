@@ -1,0 +1,10 @@
+{
+  "pipeline_steps": [
+    "TfidfVectorizer",
+    "LinearSVC"
+  ],
+  "training_samples": 690,
+  "vocabulary_size": 10863,
+  "converged": true,
+  "note": "Không xuất hiện ConvergenceWarning; TF-IDF chỉ được fit trên tập huấn luyện."
+}

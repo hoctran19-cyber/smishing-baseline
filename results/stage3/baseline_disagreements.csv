@@ -1,0 +1,17 @@
+﻿source_record,SMS,nhãn_thực_tế,dự_đoán_Naive_Bayes,dự_đoán_SVM,NB_đúng,SVM_đúng,quan_hệ
+774,"SMS SERVICES. for your inclusive text credits, pls goto www.comuk.net login= 3qxj9 unsubscribe with STOP, no extra charge. help 08702840625.COMUK. 220-CM2 9AE",Lừa đảo qua SMS,Hợp lệ,Lừa đảo qua SMS,False,True,Chỉ SVM đúng
+765,"Hello, I'm Michael Hendrix from OPN Architects Inc, We found your contact on Indeed employment resume. We need a virtual Data clerk employees/ Personal Assistant Services with pay of $750 weekly. For more details click the link below to read and apply: https://opnarchitects.wixsite.com/opn-architects",Lừa đảo qua SMS,Hợp lệ,Lừa đảo qua SMS,False,True,Chỉ SVM đúng
+1001,Do you want a NEW video phone750 anytime any network mins 150 text for only five pounds per week call 08000776320 now or reply for delivery tomorrow,Lừa đảo qua SMS,Hợp lệ,Lừa đảo qua SMS,False,True,Chỉ SVM đúng
+846,DHL Express has added you to the team at https://pxlme.me/DHL.DELIVERY. Follow this link to accept or decline the invitation: https://app.joinhomebase.co,Lừa đảo qua SMS,Hợp lệ,Lừa đảo qua SMS,False,True,Chỉ SVM đúng
+1089,Knock Knock Txt whose there to 80082 to enter r weekly draw 4 a £250 gift voucher 4 a store of yr choice. T&Cs www.tkls.com age16 to stoptxtstop£1.50/week,Lừa đảo qua SMS,Hợp lệ,Lừa đảo qua SMS,False,True,Chỉ SVM đúng
+1086,"Good Day! Your Union Bank account has been flagged for fraudulent transaction. Your account will be disabled in 24 hours. Verify your account here: https://tinyurl.com/UBPVerify Good Day! We would like to notify Union Bank users about the data breach happened yesterday. Affected users will receive this message. To avoid disabling of account in 24 hours, update your details here: https://online.unionbankph.com: verify@kalapradarshini.com",Lừa đảo qua SMS,Hợp lệ,Lừa đảo qua SMS,False,True,Chỉ SVM đúng
+1056,"U.P.S:  You've  missed  our  delivery,  for  the  redelivery  of  your  parcel,  please  visit  :  https://tt.vg  to  pay  the  delivery  costs  (1.99  CAD).",Lừa đảo qua SMS,Hợp lệ,Lừa đảo qua SMS,False,True,Chỉ SVM đúng
+936,Go get your bonus now! Visit: https://shor.td/tocLn,Lừa đảo qua SMS,Hợp lệ,Lừa đảo qua SMS,False,True,Chỉ SVM đúng
+827,"U.P.S: You've missed our delivery, for the redelivery of your parcel, please visit : https://tt.vg/payups to pay the delivery costs (1.99 CAD).",Lừa đảo qua SMS,Hợp lệ,Lừa đảo qua SMS,False,True,Chỉ SVM đúng
+1043,"
+ METAMASK inform you that your wallet will be suspended please proceed to the verification:https://bitly.lc/ov65d
+ ",Lừa đảo qua SMS,Hợp lệ,Lừa đảo qua SMS,False,True,Chỉ SVM đúng
+23,"
+Alert: Beware of fraudsters sending SMS citing your SIM block/suspension/KYC/Document verification pending. DO NOT CALL BACK as they may ask you to download Apps to access your mobile phone and may get confidential information including OTP.Do not respond to SMS from unknown numbers, asking for such information other than from our official SMS ID- ViCARE.Avoid falling victim to such frauds, block these numbers and report to https://cybercrime.gov.in
+",Hợp lệ,Hợp lệ,Lừa đảo qua SMS,True,False,Chỉ NB đúng
+868,"Hi dear, Your CV has passed, please receive a salary of 2000Taka per day. Contact information: https://wa.me/8801909866268 Pruitt Group Business Account wa.me",Lừa đảo qua SMS,Hợp lệ,Lừa đảo qua SMS,False,True,Chỉ SVM đúng

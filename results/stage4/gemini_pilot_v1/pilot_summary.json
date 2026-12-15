@@ -1,0 +1,99 @@
+{
+  "date_utc": "2026-12-12T16:16:29.452857+00:00",
+  "gemini_sdk_version": "3.9.0",
+  "model_id": "gemini-3.8-flash",
+  "model_resource_name": "models/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "supported_actions": [
+    "generateContent",
+    "countTokens",
+    "createCachedContent",
+    "batchGenerateContent"
+  ],
+  "generation_config": {
+    "temperature": 0,
+    "seed": 42,
+    "max_output_tokens": 512,
+    "response_mime_type": "application/json",
+    "thinking_level": "LOW"
+  },
+  "prompt_methods": [
+    "LLM-only",
+    "Evidence-guided"
+  ],
+  "pilot_sms": 3,
+  "pilot_requests": 6,
+  "valid_json_responses": 4,
+  "input_tokens_total": 4513,
+  "output_tokens_billable_including_thoughts": 2436,
+  "pilot_cost_estimate_usd_paid_standard": 0.01251975,
+  "cost_estimate_methods": {
+    "LLM-only": {
+      "estimated_input_tokens": 7027,
+      "estimated_output_tokens": 6500,
+      "estimated_cost_usd_paid_standard": 0.029645
+    },
+    "Evidence-guided": {
+      "estimated_input_tokens": 23060,
+      "estimated_output_tokens": 9740,
+      "estimated_cost_usd_paid_standard": 0.05382
+    }
+  },
+  "pricing": {
+    "input_usd_per_million": 0.75,
+    "output_usd_per_million": 3.75,
+    "rate_source": "https://ai.google.dev/gemini-api/docs/pricing",
+    "tier": "Standard paid tier; through 2026-12-31"
+  },
+  "billing_balance_verified": false,
+  "billing_note": "Gemini API key can verify model access and generation, but Gemini API does not expose the project prepay balance/billing-page state; rely on the user's billing note for that account detail.",
+  "key_source": "/Users/johnnytran/Projects/NLP_SmishX/smishing-baseline/.env",
+  "api_key_logged": false,
+  "ground_truth_sent": false,
+  "sample_selection": {
+    "test_samples": 173,
+    "selected_samples": 20,
+    "selection_rule": "Tất cả 5 lỗi LinearSVC ∪ tất cả 12 bất đồng NB/SVM; bổ sung tối đa hai mẫu đúng cho mỗi lớp (seed=42); khử trùng theo source_record.",
+    "all_linear_svc_errors_included": true,
+    "all_nb_svm_disagreements_included": true,
+    "selected_true_label_counts": {
+      "Lừa đảo qua SMS": 15,
+      "Hợp lệ": 5
+    },
+    "selected_svm_error_count": 5,
+    "selected_disagreement_count": 12,
+    "selected_source_records": [
+      23,
+      90,
+      512,
+      615,
+      765,
+      774,
+      784,
+      827,
+      846,
+      868,
+      880,
+      936,
+      1001,
+      1013,
+      1043,
+      1056,
+      1086,
+      1089,
+      1093,
+      1130
+    ],
+    "ground_truth_prompt_fields": 0
+  },
+  "all_trial_outputs_official": false,
+  "schema_all_valid": false,
+  "latency_seconds": [
+    6.759825041983277,
+    4.413458207971416,
+    3.9932308749994263,
+    4.818842416978441,
+    5.2123739999951795,
+    4.2833821249660105
+  ]
+}

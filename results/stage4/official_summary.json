@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-12-12T16:40:25.488792+00:00",
+  "model_id": "gemini-3.8-flash",
+  "model_resource_name": "models/gemini-3.8-flash",
+  "sdk_version": "3.9.0",
+  "generation_config": {
+    "temperature": 0,
+    "seed": 42,
+    "thinking_level": "LOW",
+    "max_output_tokens": 512,
+    "output_format": "JSON schema"
+  },
+  "sms_count": 20,
+  "request_count": 40,
+  "valid_json_count": 40,
+  "methods": {
+    "LLM-only": 20,
+    "Evidence-guided": 20
+  },
+  "input_tokens": 29699,
+  "output_tokens_including_thoughts": 7829,
+  "estimated_cost_usd_reference_rates": 0.051633,
+  "reference_rates_usd_per_million": {
+    "input": 0.75,
+    "output": 3.75
+  },
+  "cost_is_estimate_not_invoice": true,
+  "billing_balance_verified": false,
+  "ground_truth_in_prompts": false,
+  "pilot_requests_excluded": true,
+  "key_source": "/Users/johnnytran/Projects/NLP_SmishX/smishing-baseline/.env",
+  "api_key_logged": false,
+  "selection_audit": {
+    "test_samples": 173,
+    "selected_samples": 20,
+    "selection_rule": "Tất cả 5 lỗi LinearSVC ∪ tất cả 12 bất đồng NB/SVM; bổ sung tối đa hai mẫu đúng cho mỗi lớp (seed=42); khử trùng theo source_record.",
+    "all_linear_svc_errors_included": true,
+    "all_nb_svm_disagreements_included": true,
+    "selected_true_label_counts": {
+      "Lừa đảo qua SMS": 15,
+      "Hợp lệ": 5
+    },
+    "selected_svm_error_count": 5,
+    "selected_disagreement_count": 12,
+    "selected_source_records": [
+      23,
+      90,
+      512,
+      615,
+      765,
+      774,
+      784,
+      827,
+      846,
+      868,
+      880,
+      936,
+      1001,
+      1013,
+      1043,
+      1056,
+      1086,
+      1089,
+      1093,
+      1130
+    ],
+    "ground_truth_prompt_fields": 0
+  },
+  "max_cost_guard_usd": 0.25
+}

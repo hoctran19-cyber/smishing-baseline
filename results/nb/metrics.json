@@ -1,0 +1,138 @@
+{
+  "accuracy": 0.9132947976878613,
+  "precision_phishing": 0.95,
+  "recall_phishing": 0.7450980392156863,
+  "f1_phishing": 0.8351648351648352,
+  "confusion_matrix": [
+    [
+      120,
+      2
+    ],
+    [
+      13,
+      38
+    ]
+  ],
+  "confusion_matrix_labels_order": [
+    "Hợp lệ (0)",
+    "Lừa đảo qua SMS (1)"
+  ],
+  "classification_report": {
+    "Hợp lệ": {
+      "precision": 0.9022556390977443,
+      "recall": 0.9836065573770492,
+      "f1-score": 0.9411764705882353,
+      "support": 122.0
+    },
+    "Lừa đảo qua SMS": {
+      "precision": 0.95,
+      "recall": 0.7450980392156863,
+      "f1-score": 0.8351648351648352,
+      "support": 51.0
+    },
+    "accuracy": 0.9132947976878613,
+    "macro avg": {
+      "precision": 0.9261278195488721,
+      "recall": 0.8643522982963677,
+      "f1-score": 0.8881706528765352,
+      "support": 173.0
+    },
+    "weighted avg": {
+      "precision": 0.9163305663001434,
+      "recall": 0.9132947976878613,
+      "f1-score": 0.9099244855790248,
+      "support": 173.0
+    }
+  },
+  "class_counts_final": {
+    "Hợp lệ": 610,
+    "Lừa đảo qua SMS": 253
+  },
+  "split": {
+    "random_state": 42,
+    "test_size": 0.2,
+    "train_samples": 690,
+    "test_samples": 173,
+    "train_class_counts": {
+      "Hợp lệ": 488,
+      "Lừa đảo qua SMS": 202
+    },
+    "test_class_counts": {
+      "Hợp lệ": 122,
+      "Lừa đảo qua SMS": 51
+    }
+  },
+  "data_processing": {
+    "raw_records": 1200,
+    "well_formed_records": 1200,
+    "malformed_records_excluded": 0,
+    "missing_sms_before_drop": 0,
+    "missing_label_before_drop": 0,
+    "records_after_missing_drop": 1200,
+    "records_before_dedup": 1200,
+    "duplicate_rows_removed_same_text_same_label": 25,
+    "duplicate_label_conflict_groups": 0,
+    "unique_records_after_dedup": 1175,
+    "unique_spam_records_excluded": 312,
+    "binary_records_final": 863,
+    "raw_label_counts_before_dedup": {
+      "legitimate": 622,
+      "spam": 319,
+      "smishing": 259
+    },
+    "unique_label_counts_after_dedup": {
+      "legitimate": 610,
+      "spam": 312,
+      "smishing": 253
+    },
+    "final_class_counts": {
+      "Hợp lệ": 610,
+      "Lừa đảo qua SMS": 253
+    },
+    "column_names": [
+      "SMS",
+      "label",
+      "if_URL",
+      "if_phone",
+      "if_email"
+    ]
+  },
+  "configuration": {
+    "text_column": "SMS",
+    "label_column": "label",
+    "label_mapping": {
+      "legitimate": 0,
+      "smishing/phishing": 1,
+      "spam": "excluded"
+    },
+    "tfidf": {
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "sublinear_tf": true
+    },
+    "multinomial_nb": {
+      "alpha": 1.0,
+      "fit_prior": true
+    },
+    "positive_class": "lừa đảo qua SMS (1)"
+  },
+  "software_versions": {
+    "python": "3.11.18",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0"
+  },
+  "error_analysis": {
+    "total_test_errors": 15,
+    "false_positives": 2,
+    "false_negatives": 13
+  }
+}
